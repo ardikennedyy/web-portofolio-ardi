@@ -122,7 +122,7 @@ export const portfolioConfig = {
     },
     {
       id: 2,
-      count: 7,
+      count: 9,
       label: "CERTIFICATES",
       description: "Skills validated",
       icon: "certificate"
@@ -221,6 +221,20 @@ export const portfolioConfig = {
       issuer: "Google for Education",
       year: "2026",
       image: "/images/cert-gemini-certified.png"
+    },
+    {
+      id: 8,
+      title: "Memulai Pemrograman Dengan Java",
+      issuer: "Dicoding Indonesia",
+      year: "2026",
+      image: "/images/cert-dicoding-java.png"
+    },
+    {
+      id: 9,
+      title: "Belajar Prinsip Pemrograman SOLID",
+      issuer: "Dicoding Indonesia",
+      year: "2026",
+      image: "/images/cert-dicoding-solid.png"
     }
   ],
 
