@@ -115,14 +115,14 @@ export const portfolioConfig = {
   stats: [
     {
       id: 1,
-      count: 2,
+      count: 3,
       label: "PROJECTS",
       description: "Innovative solutions crafted",
       icon: "code"
     },
     {
       id: 2,
-      count: 5,
+      count: 7,
       label: "CERTIFICATES",
       description: "Skills validated",
       icon: "certificate"
@@ -148,6 +148,16 @@ export const portfolioConfig = {
       tags: ["Flutter", "Fintech", "Mobile App", "UI/UX"],
       demoUrl: "https://github.com/liawaan/finpay",
       githubUrl: "https://github.com/liawaan/finpay",
+      featured: true
+    },
+    {
+      id: 3,
+      title: "KilatStudio - Web Photobooth",
+      description: "Studio photobooth web modern dengan 24+ frame estetik & Canva, auto-capture webcam live, editor stiker & coretan, musik booth, serta ekspor PNG HD dan IG Story 9:16.",
+      image: "/images/kilatstudio-photobooth.png",
+      tags: ["React", "TypeScript", "Tailwind CSS", "Photobooth"],
+      demoUrl: "https://kilatstudio-booth.vercel.app",
+      githubUrl: "https://github.com/ardikennedyy/PROJECT-ARDI",
       featured: true
     }
   ],
@@ -187,6 +197,20 @@ export const portfolioConfig = {
       issuer: "Program 100% Online Universitas Esa Unggul",
       year: "2026",
       image: "/images/cert-software-engineering.jpg"
+    },
+    {
+      id: 6,
+      title: "Workshop Nasional Gemini Academy: Higher Education - University Student",
+      issuer: "Google for Education & Websis for Edu",
+      year: "2026",
+      image: "/images/cert-gemini-academy.png"
+    },
+    {
+      id: 7,
+      title: "Siswa Tersertifikasi Gemini (Universitas)",
+      issuer: "Google for Education",
+      year: "2026",
+      image: "/images/cert-gemini-certified.png"
     }
   ],
 
