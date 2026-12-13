@@ -115,7 +115,7 @@ export const portfolioConfig = {
   stats: [
     {
       id: 1,
-      count: 3,
+      count: 4,
       label: "PROJECTS",
       description: "Innovative solutions crafted",
       icon: "code"
@@ -158,6 +158,16 @@ export const portfolioConfig = {
       tags: ["React", "TypeScript", "Tailwind CSS", "Photobooth"],
       demoUrl: "https://kilatstudio-booth.vercel.app",
       githubUrl: "https://github.com/ardikennedyy/PROJECT-ARDI",
+      featured: true
+    },
+    {
+      id: 4,
+      title: "Warung Masakan Betawi ARKA",
+      description: "Website kuliner Betawi otentik dengan pemesanan keranjang multi-item via WhatsApp, kalkulator catering, ulasan pelanggan real-time, dark mode, ekspor menu PDF, dan dashboard admin Supabase.",
+      image: "/images/warung-betawi-arka.png",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
+      demoUrl: "https://warung-betawi-arka.vercel.app",
+      githubUrl: "https://github.com/ardikennedyy/project-mandiri-2",
       featured: true
     }
   ],
