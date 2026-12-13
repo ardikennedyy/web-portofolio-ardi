@@ -122,7 +122,7 @@ export const portfolioConfig = {
     },
     {
       id: 2,
-      count: 9,
+      count: 10,
       label: "CERTIFICATES",
       description: "Skills validated",
       icon: "certificate"
@@ -235,6 +235,13 @@ export const portfolioConfig = {
       issuer: "Dicoding Indonesia",
       year: "2026",
       image: "/images/cert-dicoding-solid.png"
+    },
+    {
+      id: 10,
+      title: "Belajar Dasar Manajemen Proyek",
+      issuer: "Dicoding Indonesia",
+      year: "2026",
+      image: "/images/cert-dicoding-manajemen-proyek.png"
     }
   ],
 
