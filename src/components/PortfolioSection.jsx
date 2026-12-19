@@ -128,7 +128,10 @@ export default function PortfolioSection() {
                         alt={item.title}
                         style={{
                           objectFit: "cover",
-                          objectPosition: item.title.includes("FinPay") ? "top center" : "center",
+                          objectPosition:
+                            item.title.includes("FinPay") || item.title.includes("Sona")
+                              ? "top center"
+                              : "center",
                         }}
                         className="w-full h-full group-hover:scale-105 transition-transform duration-500"
                       />

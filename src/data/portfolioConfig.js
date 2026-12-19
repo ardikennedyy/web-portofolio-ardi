@@ -115,7 +115,7 @@ export const portfolioConfig = {
   stats: [
     {
       id: 1,
-      count: 4,
+      count: 5,
       label: "PROJECTS",
       description: "Innovative solutions crafted",
       icon: "code"
@@ -168,6 +168,16 @@ export const portfolioConfig = {
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
       demoUrl: "https://warung-betawi-arka.vercel.app",
       githubUrl: "https://github.com/ardikennedyy/project-mandiri-2",
+      featured: true
+    },
+    {
+      id: 5,
+      title: "Sona - Music Streaming App",
+      description: "Aplikasi web streaming musik mobile-first dengan pemutaran lagu penuh YouTube Music & Audius, lirik berjalan real-time, 5-Band EQ, penyimpanan offline IndexedDB, dan Supabase Cloud Sync.",
+      image: "/images/sona-music.png",
+      tags: ["React", "TypeScript", "Supabase", "Music Streaming"],
+      demoUrl: "https://sona-music-flax.vercel.app",
+      githubUrl: "https://github.com/ardikennedyy/PROJECT-SONA-MUSIC",
       featured: true
     }
   ],
